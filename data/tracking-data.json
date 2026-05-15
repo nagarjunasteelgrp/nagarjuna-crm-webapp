@@ -1,0 +1,279 @@
+[
+  {
+    "id": 276499,
+    "latitude": 16.4709138,
+    "longitude": 80.704308,
+    "address": "Vignan Bharat Public School Road D.NO-13-139/4F2, Poranki, Vijayawada, India",
+    "trackingType": "captured",
+    "dealerId": 5086,
+    "distance": 17.54,
+    "userId": 43,
+    "createdAt": "2025-04-01T13:32:27.228Z",
+    "updatedAt": "2025-04-01T13:32:27.228Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": {
+      "personName": "Harsha",
+      "companyName": "challa Venkata Subbayya &Co",
+      "contactType": "dealer",
+      "address": "Bhavanipuram"
+    },
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 276498,
+    "latitude": 16.5444874,
+    "longitude": 80.5978447,
+    "address": " 76/18/70, Jojinagar, Vijayawada, India",
+    "trackingType": "captured",
+    "dealerId": 6397,
+    "distance": 17.68,
+    "userId": 43,
+    "createdAt": "2025-04-01T13:32:03.340Z",
+    "updatedAt": "2025-04-01T13:32:03.340Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": {
+      "personName": "Pullarao",
+      "companyName": "KK STEEL ENTERPRISES",
+      "contactType": "dealer",
+      "address": "Bhavanipuram"
+    },
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 276457,
+    "latitude": 16.4709138,
+    "longitude": 80.704308,
+    "address": "Vignan Bharat Public School Road D.NO-13-139/4F2, Poranki, Vijayawada, India",
+    "trackingType": "auto",
+    "dealerId": null,
+    "distance": 17.54,
+    "userId": 43,
+    "createdAt": "2025-04-01T13:31:52.685Z",
+    "updatedAt": "2025-04-01T13:31:52.685Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": null,
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 275907,
+    "latitude": 16.5444872,
+    "longitude": 80.5978446,
+    "address": " 76/18/70, Jojinagar, Vijayawada, India",
+    "trackingType": "captured",
+    "dealerId": 6397,
+    "distance": 0,
+    "userId": 43,
+    "createdAt": "2025-04-01T11:18:09.990Z",
+    "updatedAt": "2025-04-01T11:18:09.990Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": {
+      "personName": "Pullarao",
+      "companyName": "KK STEEL ENTERPRISES",
+      "contactType": "dealer",
+      "address": "Bhavanipuram"
+    },
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 275906,
+    "latitude": 16.5444872,
+    "longitude": 80.5978446,
+    "address": " 76/18/70, Jojinagar, Vijayawada, India",
+    "trackingType": "captured",
+    "dealerId": 1119,
+    "distance": 0,
+    "userId": 43,
+    "createdAt": "2025-04-01T11:17:55.876Z",
+    "updatedAt": "2025-04-01T11:17:55.876Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": {
+      "personName": "RAJUBOINA PRASAD",
+      "companyName": "MAHESWARA BUILDINGS AND ROOFINGS",
+      "contactType": "dealer",
+      "address": "NTR"
+    },
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 275904,
+    "latitude": 16.5444889,
+    "longitude": 80.5978428,
+    "address": " 76/18/70, Jojinagar, Vijayawada, India",
+    "trackingType": "captured",
+    "dealerId": 1138,
+    "distance": 0,
+    "userId": 43,
+    "createdAt": "2025-04-01T11:17:39.805Z",
+    "updatedAt": "2025-04-01T11:17:39.805Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": {
+      "personName": "RAJUBOINA PRASAD",
+      "companyName": "TARAKARAMA STEEL SUPPLIERS",
+      "contactType": "dealer",
+      "address": "Sattupally"
+    },
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 275884,
+    "latitude": 16.5444889,
+    "longitude": 80.5978428,
+    "address": " 76/18/70, Jojinagar, Vijayawada, India",
+    "trackingType": "auto",
+    "dealerId": null,
+    "distance": 12.61,
+    "userId": 43,
+    "createdAt": "2025-04-01T11:17:30.461Z",
+    "updatedAt": "2025-04-01T11:17:30.461Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": null,
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 274979,
+    "latitude": 16.4871109,
+    "longitude": 80.6651862,
+    "address": " 63, , Vijayawada, India",
+    "trackingType": "captured",
+    "dealerId": 2347,
+    "distance": 0,
+    "userId": 43,
+    "createdAt": "2025-04-01T07:42:57.000Z",
+    "updatedAt": "2025-04-01T07:42:57.000Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": {
+      "personName": "sri venkata Raghava traders",
+      "companyName": "mutyam steel pvt ltd",
+      "contactType": "dealer",
+      "address": "Tiruvuru"
+    },
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 274512,
+    "latitude": 16.4870962,
+    "longitude": 80.6651828,
+    "address": " 63, , Vijayawada, India",
+    "trackingType": "auto",
+    "dealerId": null,
+    "distance": 0,
+    "userId": 43,
+    "createdAt": "2025-04-01T06:17:21.881Z",
+    "updatedAt": "2025-04-01T06:17:21.881Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": null,
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 274409,
+    "latitude": 16.4870967,
+    "longitude": 80.6651484,
+    "address": " 74-10-5, New Rtc Colony, Vijayawada, India",
+    "trackingType": "auto",
+    "dealerId": null,
+    "distance": 0.03,
+    "userId": 43,
+    "createdAt": "2025-04-01T05:47:15.785Z",
+    "updatedAt": "2025-04-01T05:47:15.785Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": null,
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 274241,
+    "latitude": 16.4869746,
+    "longitude": 80.6652301,
+    "address": " 64, , Vijayawada, India",
+    "trackingType": "auto",
+    "dealerId": null,
+    "distance": 0.03,
+    "userId": 43,
+    "createdAt": "2025-04-01T05:16:15.748Z",
+    "updatedAt": "2025-04-01T05:16:15.748Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": null,
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 274185,
+    "latitude": 16.4871255,
+    "longitude": 80.6651508,
+    "address": " 74-10-5, New Rtc Colony, Vijayawada, India",
+    "trackingType": "auto",
+    "dealerId": null,
+    "distance": 0,
+    "userId": 43,
+    "createdAt": "2025-04-01T04:45:16.286Z",
+    "updatedAt": "2025-04-01T04:45:16.286Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": null,
+    "trackingNotes": [],
+    "trackingImages": []
+  },
+  {
+    "id": 274082,
+    "latitude": 16.4871499,
+    "longitude": 80.665176,
+    "address": " 63, , Vijayawada, India",
+    "trackingType": "auto",
+    "dealerId": null,
+    "distance": 0,
+    "userId": 43,
+    "createdAt": "2025-04-01T04:14:16.664Z",
+    "updatedAt": "2025-04-01T04:14:16.664Z",
+    "user": {
+      "name": "DASARI RUBENU",
+      "email": "krishna.aso@mutyamsteel.com"
+    },
+    "dealer": null,
+    "trackingNotes": [],
+    "trackingImages": []
+  }
+]
